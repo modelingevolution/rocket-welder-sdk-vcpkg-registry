@@ -1,7 +1,7 @@
 {
   "default": {
     "rocket-welder-sdk": {
-      "baseline": "3.5.0",
+      "baseline": "3.6.0",
       "port-version": 0
     }
   }
